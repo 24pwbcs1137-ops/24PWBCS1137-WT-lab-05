@@ -1,0 +1,81 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>T15 Detailed</title><link rel="stylesheet" href="../CSS Files/task 15.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">UET<span>Peshawar</span></div>
+    <nav class="nav">
+      <button class="menu-toggle" aria-label="Toggle Menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Courses</a></li>
+        <li><a href="#">Faculty</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <picture>
+      <source media="(min-width: 1024px)" srcset="https://picsum.photos/1200/500?1" />
+      <source media="(min-width: 600px)" srcset="https://picsum.photos/800/400?2" />
+      <img src="https://picsum.photos/400/300?3" alt="UET Campus" loading="lazy" />
+    </picture>
+    <div class="hero-text">
+      <h1>Welcome to CS 224L – Web Technologies</h1>
+      <p>Build, design, and innovate the modern web — guided by expert faculty.</p>
+      <a href="#" class="btn-primary">Explore Course</a>
+    </div>
+  </section>
+
+  <main class="content">
+    <section class="about">
+      <h2>About the Course</h2>
+      <p>
+        CS 224L provides hands-on learning in web technologies — HTML5, CSS3, JavaScript,
+        and responsive design principles. Students gain the skills to develop interactive,
+        accessible, and professional-grade web applications.
+      </p>
+    </section>
+
+    <section class="features">
+      <div class="feature">
+        <img src="https://picsum.photos/100/100?4" alt="HTML5" />
+        <h3>HTML 5</h3>
+        <p>Learn the structure of the modern web using semantic elements.</p>
+      </div>
+      <div class="feature">
+        <img src="https://picsum.photos/100/100?5" alt="CSS3" />
+        <h3>CSS 3</h3>
+        <p>Design responsive, beautiful layouts with Flexbox and Grid.</p>
+      </div>
+      <div class="feature">
+        <img src="https://picsum.photos/100/100?6" alt="JavaScript" />
+        <h3>JavaScript</h3>
+        <p>Make web pages come alive with interactivity and logic.</p>
+      </div>
+    </section>
+
+    <section class="contact">
+      <h2>Contact Information</h2>
+      <p>
+        Department of Computer Science<br />
+        University of Engineering & Technology, Peshawar
+      </p>
+      <a href="#" class="btn-secondary">Visit Department Site</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 Department of Computer Science | UET Peshawar</p>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>

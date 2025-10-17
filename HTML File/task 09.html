@@ -1,0 +1,61 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>T09 Detailed</title><link rel="stylesheet" href="../CSS Files/task 09.css">
+</head><body>
+
+  <aside class="sidebar">
+    <h2>Dashboard</h2>
+    <nav>
+      <a href="#">🏠 Home</a>
+      <a href="#">📊 Analytics</a>
+      <a href="#">🛍️ Products</a>
+      <a href="#">⚙️ Settings</a>
+    </nav>
+  </aside>
+
+  <header class="header">
+    <button id="toggleSidebar">☰</button>
+    <h1>NextGen Admin Panel</h1>
+  </header>
+
+  <main class="main">
+    <section class="stats">
+      <div class="card">
+        <h3>Users</h3>
+        <p>1,540</p>
+      </div>
+      <div class="card">
+        <h3>Sales</h3>
+        <p>$10,420</p>
+      </div>
+      <div class="card">
+        <h3>Orders</h3>
+        <p>470</p>
+      </div>
+      <div class="card">
+        <h3>Revenue</h3>
+        <p>$34,120</p>
+      </div>
+    </section>
+
+    <section class="content">
+      <div class="chart">
+        <h2>Sales Overview</h2>
+        <p>📈 Chart Placeholder (e.g., line chart)</p>
+      </div>
+      <div class="chart">
+        <h2>Recent Activity</h2>
+        <p>🕒 Activity logs go here...</p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const sidebar = document.querySelector(".sidebar");
+    const toggleBtn = document.getElementById("toggleSidebar");
+
+    toggleBtn.addEventListener("click", () => {
+      sidebar.classList.toggle("active");
+    });
+  </script>
+
+</body></html>

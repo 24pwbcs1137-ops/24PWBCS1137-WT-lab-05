@@ -1,0 +1,40 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>T06 Detailed</title><link rel="stylesheet" href="../CSS Files/task 06.css">
+<style>
+  .photo-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+  padding: 10px;
+}
+
+.photo-gallery img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+
+.photo-gallery img:hover {
+  transform: scale(1.05);
+}
+
+</style>
+</head>
+<body>
+  <h1>Grid Photo Gallery</h1>
+  <!-- <div class="photo-gallery">
+    <div class="photo">1</div><div class="photo">2</div><div class="photo">3</div><div class="photo">4</div><div class="photo">5</div>
+  </div> -->
+  <div class="photo-gallery">
+  <img src="../Pictures/02.jpeg" alt="Photo 1">
+  <img src="../Pictures/03.jpeg" alt="Photo 2">
+  <img src="../Pictures/04.jpeg" alt="Photo 3">
+  <img src="../Pictures/07.jpeg" alt="Photo 4">
+  <img src="../Pictures/06.jpeg" alt="Photo 5">
+  <img src="../Pictures/05.jpeg" alt="Photo 6">
+</div>
+
+</body></html>

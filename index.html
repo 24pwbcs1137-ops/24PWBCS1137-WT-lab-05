@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WT Lab 05 – CSS Layout Techniques & Responsive Design</title>
+  <style>
+    :root {
+  --bg: #f4f7fa;
+  --text: #222;
+  --primary: #004080;
+  --card-bg: #fff;
+  --border: #ccc;
+  --hover: #eaf1ff;
+}
+
+body.dark {
+  --bg: #0d1117;
+  --text: #eee;
+  --primary: #3da9fc;
+  --card-bg: #161b22;
+  --border: #333;
+  --hover: #1f6feb;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  transition: 0.3s;
+}
+
+header {
+  background: var(--primary);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+header h1 { margin: 0; font-size: 2rem; }
+header p { margin: 6px 0; }
+
+.btn {
+  background: white;
+  border: none;
+  color: var(--primary);
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.btn:hover { background: var(--hover); }
+
+main {
+  max-width: 1000px;
+  margin: 40px auto;
+  background: var(--card-bg);
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: var(--primary);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  padding: 15px;
+  text-align: center;
+  border-radius: 10px;
+  text-decoration: none;
+  color: var(--text);
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.card span { font-size: 0.9rem; color: #666; }
+body.dark .card span { color: #aaa; }
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  border-color: var(--primary);
+}
+
+footer {
+  text-align: center;
+  color: #777;
+  font-size: 0.9rem;
+  margin: 30px 0;
+}
+body.dark footer { color: #999; }
+
+@media (max-width: 600px) {
+  header h1 { font-size: 1.5rem; }
+  main { margin: 20px; padding: 15px; }
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>CS224L – Web Technologies</h1>
+    <p> <strong>Muhammad Umar Shah</strong></p>
+    <p><strong>Instructor:</strong> Mr. Mohammad | <strong>Department of Computer Science</strong>, UET Peshawar</p>
+
+    <button id="themeToggle" class="btn">🌙 Dark Mode</button>
+  </header>
+
+  <main>
+    <section class="tasks">
+      <h2>Lab 05 Tasks</h2>
+      <div class="grid">
+        <a href="./HTML File/task 01 .html" class="card">Task 01:<span>Display Property Showcase</span></a>
+        <a href="./HTML File/task 02.html" class="card">Task 02:<span>Float-Based Layout</span></a>
+        <a href="./HTML File/task 03.html" class="card">Task 03:<br><span>Positioning Challenge</span></a>
+        <a href="./HTML File/task 04.html" class="card">Task 04:<span>Flexbox Navigation System</span></a>
+        <a href="./HTML File/task 05.html" class="card">Task 05:<span>Flexbox Card Layout</span></a>
+        <a href="./HTML File/task 06.html" class="card">Task 06:<span>CSS Grid Photo Gallery</span></a>
+        <a href="./HTML File/task 07.html" class="card">Task 07:<span>Holy Grail Layout</span></a>
+        <a href="./HTML File/task 08.html" class="card">Task 08:<span>E-commerce Product Grid</span></a>
+        <a href="./HTML File/task 09.html" class="card">Task 09:<span>Dashboard Layout</span></a>
+        <a href="./HTML File/task 10.html" class="card">Task 10:<span>Media Query Demonstration</span></a>
+        <a href="./HTML File/task 11.html" class="card">Task 11:<span>Responsive Magazine Layout</span></a>
+        <a href="./HTML File/task 12.html" class="card">Task 12:<span>Flexbox Form Builder</span></a>
+        <a href="./HTML File/task 13.html" class="card">Task 13:<span>Portfolio Layout</span></a>
+        <a href="./HTML File/task 14.html" class="card">Task 14:<span>Responsive Data Table</span></a>
+        <a href="./HTML File/task 15.html" class="card">Task 15:<span>Mobile-First Landing Page</span></a>
+        <a href="./HTML File/task 16.html" class="card">Task 16:<span>Breakpoint Implementation</span></a>
+        <a href="./HTML File/task 17.html" class="card">Task 17:<span>Responsive Utility Classes</span></a>
+        <a href="./HTML File/task 18.html" class="card">Task 18:<span>Dark Mode & Preference Queries</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 CS224L – University of Engineering & Technology, Peshawar</p>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('themeToggle');
+    btn.addEventListener('click', () => {
+      document.body.classList.toggle('dark');
+      btn.textContent = document.body.classList.contains('dark') ? '☀️ Light Mode' : '🌙 Dark Mode';
+    });
+  </script>
+</body>
+</html>

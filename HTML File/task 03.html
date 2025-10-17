@@ -1,0 +1,70 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>T03 Detailed</title>
+<link rel="stylesheet" href="../CSS Files/task 03.css"></head>
+<body>
+  <!-- Fixed Header -->
+  <header>
+    <h1>TechVerse Lab</h1>
+  </header>
+
+  <!-- Sidebar + Main Content -->
+  <div class="container">
+    <aside class="sidebar">
+      <div class="sticky-box">Pinned Tools</div>
+      <div class="sticky-box">Quick Links</div>
+      <div class="sticky-box">Web Resources</div>
+    </aside>
+
+    <main class="content">
+      <h2>Mastering CSS Positioning</h2>
+      <p>
+        Positioning properties like <strong>fixed</strong>, <strong>sticky</strong>, and <strong>absolute</strong> define how elements interact within the layout.
+        Mastering them allows designers to create dynamic interfaces that adapt to screen size and scrolling behavior.
+      </p>
+      <p>
+        Modern web apps use these techniques to keep headers visible, modals interactive, and sidebars accessible — no matter how the page flows.
+      </p>
+
+      <button id="openModal">Show Modal</button>
+
+      <p>
+        Combine positioning with <strong>z-index</strong> and responsive rules to ensure the best user experience on all devices.
+      </p>
+    </main>
+  </div>
+
+  <!-- Modal Dialog -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <h3>Interactive Modal</h3>
+      <p>This modal demonstrates absolute positioning with an overlay effect. Click outside or the button below to close.</p>
+      <button id="closeModal">Close</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 TechVerse Lab | UET Peshawar — Advanced Layout Demo
+  </footer>
+
+  <!-- Theme Toggle -->
+  <button class="theme-toggle" id="themeToggle">🌙</button>
+
+  <script>
+    // Modal toggle behavior
+    const modal = document.getElementById("modal");
+    const open = document.getElementById("openModal");
+    const close = document.getElementById("closeModal");
+
+    open.onclick = () => modal.style.display = "flex";
+    close.onclick = () => modal.style.display = "none";
+    modal.onclick = (e) => { if (e.target === modal) modal.style.display = "none"; };
+
+    // Theme toggle
+    const toggle = document.getElementById("themeToggle");
+    toggle.onclick = () => {
+      document.body.classList.toggle("dark");
+      toggle.textContent = document.body.classList.contains("dark") ? "☀️" : "🌙";
+    };
+  </script>
+</body></html>

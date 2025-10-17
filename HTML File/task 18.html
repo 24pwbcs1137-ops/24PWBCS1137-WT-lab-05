@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+<title>T18 Detailed</title>
+<link rel="stylesheet" href="../CSS Files/task 18.css">
+</head>
+<body>
+  <header>
+    <h1>Dark Mode & User Preferences</h1>
+    <p>Interactive, accessible, and responsive demo — by <strong>Umar Shah</strong></p>
+  </header>
+
+  <button class="theme-toggle" onclick="toggleTheme()">🌙 Toggle Theme</button>
+
+  <main>
+    <section class="content">
+      <p>This demo reacts to system preferences and lets you toggle modes manually:</p>
+      <ul>
+        <li><strong>Dark / Light Mode</strong> — system & manual toggle</li>
+        <li><strong>Reduced Motion</strong> — disables transitions</li>
+        <li><strong>High Contrast</strong> — improves readability</li>
+        <li><strong>Print Mode</strong> — hides nonessential elements</li>
+      </ul>
+
+      <div class="card">
+        <h2>Demo Card</h2>
+        <p>Experience dynamic color and motion responses based on your settings.</p>
+        <button class="btn">Try Action</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 — Responsive Design Lab | UET Peshawar</p>
+  </footer>
+
+  <script>
+    // Theme Toggle Functionality
+    function toggleTheme() {
+      document.body.classList.toggle("dark");
+    }
+  </script>
+</body>
+</html>

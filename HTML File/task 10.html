@@ -1,0 +1,63 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>T10 Detailed</title><link rel="stylesheet" href="../CSS Files/task 10.css">
+</head><body>
+  <header class="header">
+    <h1>Responsive Design Showcase</h1>
+    <nav class="nav">
+      <button id="menuBtn">☰</button>
+      <ul id="navLinks">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Gallery</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main">
+    <section class="info">
+      <h2>Responsive Design Demonstration</h2>
+      <p>This page shows how layouts, typography, and navigation adapt automatically to different screen sizes using <strong>CSS Media Queries</strong>.</p>
+    </section>
+
+    <section class="typography">
+      <h2>Typography Scaling</h2>
+      <p>Resize your browser to watch text and elements adjust for optimal readability on phones, tablets, and desktops.</p>
+    </section>
+
+    <section class="layout">
+      <h2>Layout Transformation</h2>
+      <div class="boxes">
+        <div class="box">Box 1</div>
+        <div class="box">Box 2</div>
+        <div class="box">Box 3</div>
+        <div class="box">Box 4</div>
+      </div>
+    </section>
+
+    <section class="breakpoint">
+      <h2>Breakpoint Indicator</h2>
+      <p>Current Screen Width: <span id="screenSize"></span></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 Responsive Design Showcase | Media Query Practice</p>
+  </footer>
+
+  <script>
+    const screenSize = document.getElementById("screenSize");
+    const navLinks = document.getElementById("navLinks");
+    const menuBtn = document.getElementById("menuBtn");
+
+    function updateSize() {
+      screenSize.textContent = window.innerWidth + "px";
+    }
+    window.addEventListener("resize", updateSize);
+    updateSize();
+
+    menuBtn.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+    });
+  </script>
+</body></html>

@@ -1,0 +1,86 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>T08 Detailed</title><link rel="stylesheet" href="../CSS Files/task 08.css">
+</head><body>
+  <header>
+    <h1>ShopEase — Online Store</h1>
+    <button class="filter-toggle" id="filterBtn">☰ Filters</button>
+  </header>
+
+  <div class="container">
+    <aside id="sidebar">
+      <h2>Filters</h2>
+      <label><input type="checkbox"> Electronics</label>
+      <label><input type="checkbox"> Fashion</label>
+      <label><input type="checkbox"> Home Decor</label>
+      <label><input type="checkbox"> Sports</label>
+      <label><input type="checkbox"> Sale Items</label>
+    </aside>
+
+    <main>
+      <div class="search-bar">
+        <input type="text" placeholder="Search products...">
+        <button>Search</button>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <img src="https://picsum.photos/250/200?11" alt="">
+          <div class="card-content">
+            <h3>Bluetooth Speaker</h3>
+            <p>Compact design with powerful sound</p>
+            <button>Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://picsum.photos/250/200?12" alt="">
+          <div class="card-content">
+            <h3>Running Shoes</h3>
+            <p>Comfortable and stylish for all-day wear</p>
+            <button>Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://picsum.photos/250/200?13" alt="">
+          <div class="card-content">
+            <h3>Smartphone</h3>
+            <p>6.5" Display, 128GB storage</p>
+            <button>Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://picsum.photos/250/200?14" alt="">
+          <div class="card-content">
+            <h3>Desk Lamp</h3>
+            <p>LED light with 3 brightness modes</p>
+            <button>Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://picsum.photos/250/200?15" alt="">
+          <div class="card-content">
+            <h3>Wrist Watch</h3>
+            <p>Classic leather strap design</p>
+            <button>Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <footer>
+    <p>© 2025 ShopEase — All Rights Reserved</p>
+  </footer>
+
+  <script>
+    const filterBtn = document.getElementById("filterBtn");
+    const sidebar = document.getElementById("sidebar");
+
+    filterBtn.addEventListener("click", () => {
+      sidebar.classList.toggle("active");
+    });
+  </script>
+</body></html>
